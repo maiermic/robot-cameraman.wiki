@@ -1,0 +1,31 @@
+Notes about research topics
+
+## Transmitter
+
+### Wi-Fi
+Small range, but fast. Is currently used for manual control and streaming live image.
+
+### Bluetooth 5 Long Range (Coded Phy)
+Smartphone may be used as transmitter. Only a few [models](https://github.com/opendroneid/receiver-android/blob/master/supported-smartphones.md#list-of-devices-and-their-capabilities) with decent support. Smartphones only have low transmit power.
+
+According to [this](https://www.arendi.ch/media/ble_5_-_longrange.pdf) presentation:
+
+> Zusammenfassung
+> * Im Moment gibt es noch keine zufriedenstellende Lösung mit coded
+PHY
+> * Kleiner Gewinn in Büroumgebung
+> * Kein Gewinn im Freifeld
+> * Die gemessenen Werte sind weit weg von den versprochenen 12dB
+
+> Nachteile von Coded PHY:
+> * Langsamere Kommunikation
+> * 2-8 mal höherer Stromverbrauch
+> * Risiko von Kollisionen mit anderen Funkgeräten steigt
+> * Andere Funkgeräte werden eher gestört
+> * Längere «Blindzeit» beim Central device
+
+### nRF24
+Range of 1 km may be possible. Quite cheap. May be used to send GPS location of target and simple control commands.
+* [Arduino + NRF24 simple tutorial and range test](https://www.youtube.com/watch?v=57pdX6b0sfw&ab_channel=TehnoManik)
+* [Praxisbericht: NRF24L01 2,4 GHz Sende und Empfangsmodul für Arduino](https://www.rc-modellbau-portal.de/index.php?threads/nrf24l01-2-4-ghz-sende-und-empfangsmodul-f%C3%BCr-arduino.6753/)
+* [Smart Buoy [Episode 2] - GPS, Radio (NRF24) and a SD card module tutorial](https://www.youtube.com/watch?v=xz1ix76U28E&ab_channel=T3chFlicks)
