@@ -24,7 +24,7 @@ PHY
 > * Andere Funkgeräte werden eher gestört
 > * Längere «Blindzeit» beim Central device
 
-### nRF24
+### [nRF24](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF24-series)
 Range of 1 km may be possible. Quite cheap. May be used to send GPS location of target and simple control commands.
 * [Arduino + NRF24 simple tutorial and range test](https://www.youtube.com/watch?v=57pdX6b0sfw&ab_channel=TehnoManik)
 * [Praxisbericht: NRF24L01 2,4 GHz Sende und Empfangsmodul für Arduino](https://www.rc-modellbau-portal.de/index.php?threads/nrf24l01-2-4-ghz-sende-und-empfangsmodul-f%C3%BCr-arduino.6753/)
