@@ -29,3 +29,4 @@ Range of 1 km may be possible. Quite cheap. May be used to send GPS location of 
 * [Arduino + NRF24 simple tutorial and range test](https://www.youtube.com/watch?v=57pdX6b0sfw&ab_channel=TehnoManik)
 * [Praxisbericht: NRF24L01 2,4 GHz Sende und Empfangsmodul für Arduino](https://www.rc-modellbau-portal.de/index.php?threads/nrf24l01-2-4-ghz-sende-und-empfangsmodul-f%C3%BCr-arduino.6753/)
 * [Smart Buoy [Episode 2] - GPS, Radio (NRF24) and a SD card module tutorial](https://www.youtube.com/watch?v=xz1ix76U28E&ab_channel=T3chFlicks)
+* [NRF24L01 PA NLA Funkmodul für Arduino](https://www.youtube.com/watch?v=-kNligGP8GU&ab_channel=AEQ-WEB)
