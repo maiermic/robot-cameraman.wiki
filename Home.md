@@ -1,5 +1,19 @@
 Notes about research topics
 
+## Cameras
+
+### Panasonic
+Only camera brand that is supported right now by the robot (create issue for any other camera you like to use). REST API is used. Live view and current state (e.g. zoom) via UDP.
+
+### Sony
+Not supported yet, but similar to Panasonic: [Camera Remote API](https://developer.sony.com/develop/cameras/) (REST). Live view via TCP. Current state only via REST request, e.g. long polling is required to get current zoom value, which is inaccurate due to latency.
+
+Promising alternative: Multiport or LANC cable.
+
+### Canon
+- [EOS Digital SDK](https://developers.canon-europe.com/developers/s/article/Latest-EOS-SDK-Version-3-x) (PTP, USB cable)
+- [CCAPI](https://developers.canon-europe.com/developers/s/camera) (HTTP)
+
 ## Transmitter
 
 ### Wi-Fi
